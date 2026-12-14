@@ -1,0 +1,63 @@
+[
+ {
+  "date": "2026-12-02",
+  "price": 95.33,
+  "change": null,
+  "change_pct": null,
+  "tag": "地緣",
+  "reason": "伊朗通報荷莫茲海峽油輪起火，市場計入地緣風險溢價，布蘭特回到 95 美元上方。",
+  "sources": [
+   "https://www.gate.com/blog/oil-price-outlook-december-2026-hormuz-risks-2027-supply-glut"
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "price": 92.94,
+  "change": -2.39,
+  "change_pct": -2.51,
+  "tag": "庫存",
+  "reason": "美國產量創高、商業原油庫存增加 330 萬桶，壓過波斯灣油輪遇襲的擔憂。",
+  "sources": [
+   "https://www.nst.com.my/business/economy/2026/12/1591947/oil-settles-us2-barrel-lower-market-weighs-mounting-supply-and"
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "price": 91.39,
+  "change": -1.55,
+  "change_pct": -1.67,
+  "tag": "供給",
+  "reason": "IEA 預期第四季全球供給過剩約 170 萬桶/日，抵銷油輪攻擊事件的影響。",
+  "sources": [
+   "https://discoveryalert.com/analysis/crude-oil-outlook-brent-tanker-attacks-december-2026/"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "price": 89.89,
+  "change": -1.5,
+  "change_pct": -1.64,
+  "tag": "供給",
+  "reason": "市場預期供給過剩，蓋過荷莫茲海峽再度發生油輪攻擊的疑慮，連續第三個交易日收低。",
+  "sources": [
+   "https://www.bydfi.com/market-intelligence/article/oil-prices-crude-supply-expectations-tanker-shipping-disruptions-december-8-2026-1-2401"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "price": 90.75,
+  "change": 0.86,
+  "change_pct": 0.96
+ },
+ {
+  "date": "2026-12-09",
+  "price": 89.7,
+  "change": -1.05,
+  "change_pct": -1.16,
+  "tag": "庫存",
+  "reason": "美國原油與燃料庫存增幅大於預期、美元走強，收盤創兩週多以來新低；荷莫茲航運攻擊仍提供支撐。",
+  "sources": [
+   "https://www.thestar.com.my/business/2026/12/10/oil-settles-lower-on-hefty-us-crude-stock-build"
+  ]
+ }
+]
